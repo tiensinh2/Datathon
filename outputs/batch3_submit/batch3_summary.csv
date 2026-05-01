@@ -1,0 +1,2 @@
+variant,cv_mode,n_folds,mean_revenue_mae,mean_cogs_mae,mean_composite_mae,median_composite_mae,std_composite_mae,submission_path
+enriched_recent2019,rolling4,2,1072800.775367196,908163.6154751326,990482.1954211644,990482.1954211644,387305.9172873466,outputs\batch3_submit\submission_batch3_enriched_recent2019.csv

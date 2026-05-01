@@ -1,0 +1,2 @@
+variant,cv_mode,n_folds,mean_revenue_mae,mean_cogs_mae,mean_composite_mae,median_revenue_mae,median_cogs_mae,median_composite_mae,std_composite_mae,submission_path
+ratio_blend_70_30,2fold,2,871560.961472017,741902.5366895121,806731.7490807645,871560.961472017,741902.5366895121,806731.7490807645,268381.5711561639,outputs\audit_cogs_ratio\submission_batch2_ratio_blend_70_30.csv
